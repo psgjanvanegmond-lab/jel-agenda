@@ -1,26 +1,6 @@
 {
-    "updated": "2026-12-20T18:00:16+01:00",
+    "updated": "2026-12-26T12:00:18+01:00",
     "items": [
-        {
-            "start": "2026-11-23",
-            "end": "2026-11-25",
-            "start_time": "",
-            "end_time": "",
-            "title": "POP gesprekken OB in de middag en avond",
-            "location": "",
-            "description": "",
-            "type": "gesprek"
-        },
-        {
-            "start": "2026-11-25",
-            "end": "2026-11-25",
-            "start_time": "14:45",
-            "end_time": "16:15",
-            "title": "Meeloopmiddag 1",
-            "location": "",
-            "description": "",
-            "type": "groep8"
-        },
         {
             "start": "2026-11-26",
             "end": "2026-11-26",
